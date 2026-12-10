@@ -10,7 +10,7 @@ Um JSON diário em USD por conta: BuyGoods e PagAmerican, cada um com Painel Web
 
 ## Começo Rápido
 
-Requisitos: `uv`/`uvx`, Google Chrome, Node.js (hooks) e perfil AWS somente leitura `canonico-validador-user` para Athena (`us-east-1`, workgroup `primary`). Configure `.env` com **nomes**, sem publicar valores: `BUYGOODS_LOGIN`, `BUYGOODS_PASSWORD`, `BUYGOODS_URL_CONTA_2`, `PAGAMERICAN_LOGIN`, `PAGAMERICAN_PASSWORD`, `PAGAMERICAN_API_KEY`. BuyGoods API usa ainda `credentials/buygoods_account_tokens.csv` (`account_id`, `account_name`, `token`).
+Requisitos: `uv`/`uvx`, Google Chrome, Node.js (hooks) e perfil AWS somente leitura `canonico-validador-user` para Athena (`us-east-1`, workgroup `primary`; desde 10/12/2026 as canônicas são lidas no Atlas, banco `gex_atlas_db_prod_silver`). Configure `.env` com **nomes**, sem publicar valores: `BUYGOODS_LOGIN`, `BUYGOODS_PASSWORD`, `BUYGOODS_URL_CONTA_2`, `PAGAMERICAN_LOGIN`, `PAGAMERICAN_PASSWORD`, `PAGAMERICAN_API_KEY`. BuyGoods API usa ainda `credentials/buygoods_account_tokens.csv` (`account_id`, `account_name`, `token`).
 
 ```bash
 npm install                    # ativa hooks locais
