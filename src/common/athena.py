@@ -11,7 +11,8 @@ from src.common.report import account_metrics, money
 REGION = "us-east-1"
 # canonico-gateways AGENTS/CONTEXT: lake reads go through this read-only profile, never `default`.
 PROFILE = "canonico-validador-user"
-DATABASE = "gex_db_prod_silver"
+# 10/12/2026: as canônicas (fct_transacoes, fct_eventos_pos_venda, dim_conta) vêm do Atlas; as do legado pararam em 09/12.
+DATABASE = "gex_atlas_db_prod_silver"
 WORKGROUP = "primary"
 
 
